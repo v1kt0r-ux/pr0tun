@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/docker/go-connections v0.8.2
-	github.com/moby/moby/api v1.57.0
+	github.com/moby/moby/api v1.57.1
 	github.com/moby/moby/client v0.6.3
 	golang.org/x/crypto v0.60.0
 	golang.org/x/term v0.48.0
