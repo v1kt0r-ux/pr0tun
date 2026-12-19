@@ -3,8 +3,8 @@ module github.com/v1kt0r-ux/pr0tun/ci
 go 1.27
 
 require (
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
 	github.com/qdm12/log v0.1.0
 )
 
